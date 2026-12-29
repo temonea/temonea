@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Temon 👋
 
-<!--
-**temonea/temonea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 I build **Telegram bots** and **digital store automation** under **MonEx** — systems that help sell digital products automatically, from ordering to delivery.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🛒 **Telegram store bots** — catalogs, ordering, and automated delivery
+- 💳 **Payment & provider automation** — connecting payment and product providers via APIs
+- 📦 **Digital product systems** — stock, transactions, and store operations made automatic
+
+## Tech stack
+
+- JavaScript / Node.js
+- Telegram Bot API
+- REST APIs
+- Linux / VPS
+- Pterodactyl
+
+## Current focus
+
+Building automation that creates passive income — reliable bots and digital store systems that keep working around the clock.
+
+## Contact
+
+- Telegram: [AutoOrderMon_bot](https://t.me/AutoOrderMon_bot)
+
+---
+
+🇮🇩 Based in Indonesia · MonEx
