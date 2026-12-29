@@ -2,6 +2,8 @@
 
 <img src="assets/banner.jpg" alt="MonEx Banner" width="100%" />
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:7b2ff7,100:ff00aa&height=90&section=header&text=&fontSize=0" width="100%" />
+
 # 👋 Hi, I'm Temon
 
 ### 🤖 Telegram Bot Developer · Digital Store Automation · MonEx 🇮🇩
@@ -112,6 +114,8 @@ Pterodactyl panel installer & management bot — automated server provisioning w
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+<img src="https://skillicons.dev/icons?i=js,nodejs,python,telegram,mongodb,linux,git,github,vscode,bash&theme=dark" alt="Skill Icons" />
+
 </div>
 
 ## 📊 GitHub Stats
@@ -162,5 +166,7 @@ Pterodactyl panel installer & management bot — automated server provisioning w
 [![Telegram Bot](https://img.shields.io/badge/🤖_Order_Bot-@AutoOrderMon__bot-2CA5E0?style=for-the-badge)](https://t.me/AutoOrderMon_bot)
 
 **🇮🇩 Based in Indonesia · MonEx · Building in public, one bot at a time**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00aa,50:7b2ff7,100:00d9ff&height=90&section=footer" width="100%" />
 
 </div>
