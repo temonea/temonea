@@ -135,7 +135,6 @@ Pterodactyl panel installer & management bot — automated server provisioning w
 
 <div align="center">
 
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=temonea&theme=tokyonight" alt="Repos Per Language" />
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=temonea&theme=tokyonight&utcOffset=7" alt="Productive Time" />
 
 </div>
