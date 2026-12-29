@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.jpg" alt="MonEx Banner" width="100%" />
+
 # 👋 Hi, I'm Temon
 
 ### 🤖 Telegram Bot Developer · Digital Store Automation · MonEx 🇮🇩
@@ -49,6 +51,22 @@ I build **Telegram & WhatsApp bots** and **digital store automation** under **Mo
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=temonea&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9" alt="Top Languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=temonea&theme=tokyonight&hide_border=true&background=0d1117&ring=00d9ff&fire=ff00aa&currStreakLabel=00d9ff" alt="GitHub Streak" />
+
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=temonea&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/temonea/temonea/output/github-snake-dark.svg" alt="Contribution Snake" />
 
 </div>
 
