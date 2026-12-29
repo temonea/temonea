@@ -122,8 +122,10 @@ Pterodactyl panel installer & management bot — automated server provisioning w
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=temonea&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=ff00aa&text_color=c9d1d9" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=temonea&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9" alt="Top Languages" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=temonea&theme=tokyonight" alt="GitHub Stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=temonea&theme=tokyonight" alt="Top Languages" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=temonea&theme=tokyonight" alt="Profile Details" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=temonea&theme=tokyonight&hide_border=true&background=0d1117&ring=00d9ff&fire=ff00aa&currStreakLabel=00d9ff" alt="GitHub Streak" />
 
@@ -142,6 +144,25 @@ Pterodactyl panel installer & management bot — automated server provisioning w
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/temonea/temonea/output/github-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
+
+## 🧊 3D Contribution Calendar
+
+<div align="center">
+
+<img src="profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Calendar" />
+
+</div>
+
+## 🎧 Vibes
+
+<div align="center">
+
+[![Spotify](https://img.shields.io/badge/Spotify-Galau_Indo_Pelan--Pelan-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@AutoOrderMon__bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AutoOrderMon_bot)
+
+*Coding ditemani lagu galau Indonesia pelan-pelan* 🎶
 
 </div>
 
