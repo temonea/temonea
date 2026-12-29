@@ -131,11 +131,12 @@ Pterodactyl panel installer & management bot — automated server provisioning w
 
 </div>
 
-## 🏆 GitHub Trophies
+## 🏆 Developer Cards
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=temonea&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=temonea&theme=tokyonight" alt="Repos Per Language" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=temonea&theme=tokyonight&utcOffset=7" alt="Productive Time" />
 
 </div>
 
